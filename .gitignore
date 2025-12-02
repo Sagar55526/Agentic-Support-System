@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+build/
+develop-eggs/
+dist/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.bak
+*~
+.DS_Store # macOS
+
+# Environment variables
+.env
+.env.*
+.flaskenv
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+logs/
+
+# Database files (if applicable)
+*.sqlite3
+*.db
+*.bak.db
+
+# Uploads or media files
+media/
+uploads/
+
+# Test artifacts
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Build artifacts (if any)
+target/
+dist/
+
+# Jupyter Notebook files (if used)
+.ipynb_checkpoints/
+
+# Docker related files (if applicable)
+docker-compose.override.yml
+.dockerignore
